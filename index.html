@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceiling Fan to Helicopter</title>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rubik:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Ceiling Fan to Helicopter</h1>
+  <p>Strap a fan to your head. Fix whatever goes wrong. Fly what’s left.</p>
+  <ol id="steps" aria-label="Progress"></ol>
+</header>
+<main>
+  <section class="stage">
+    <canvas id="view" width="600" height="420" aria-label="Your flying machine"></canvas>
+    <p id="readout" aria-live="polite"></p>
+  </section>
+  <section class="bench">
+    <h2 id="title"></h2>
+    <p id="story"></p>
+    <div id="guess"></div>
+    <div id="controls"></div>
+    <div id="actions"></div>
+    <p id="result" aria-live="polite"></p>
+  </section>
+</main>
+<footer><span id="score">Score 0</span><span id="clock">0:00</span><button id="restart">Start over</button></footer>
+<script src="script.js"></script>
+</body>
+</html>

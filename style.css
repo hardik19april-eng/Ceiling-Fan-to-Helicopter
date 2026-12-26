@@ -1,0 +1,29 @@
+:root{--ink:#17233f;--wall:#b9d3d0;--paper:#fff;--yellow:#ffc21c;--red:#c9372c;--green:#1f7a4d}
+*{box-sizing:border-box}
+body{margin:0;padding:20px;font:17px/1.55 Rubik,system-ui,sans-serif;color:var(--ink);background:var(--wall) radial-gradient(#17233f22 2px,transparent 2px) 0 0/28px 28px}
+header,main,footer{max-width:1100px;margin:auto}
+h1{font:400 clamp(1.8rem,5vw,3rem)/1.1 'Alfa Slab One',serif;margin:0}
+h2{font:400 1.5rem 'Alfa Slab One',serif;margin:0 0 8px}
+header p{margin:6px 0 12px}
+#steps{display:flex;gap:5px;padding:0;list-style:none}
+#steps li{flex:1;height:12px;background:var(--paper);border:2px solid var(--ink)}
+#steps li.done{background:var(--green)}
+#steps li.now{background:var(--yellow)}
+main{display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:start}
+.stage,.bench{background:var(--paper);border:3px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:16px}
+canvas{width:100%;display:block;background:#dff1fb;border:2px solid var(--ink)}
+#readout{margin:8px 0 0;font-weight:600;min-height:1.5em}
+button{font:600 1rem Rubik,sans-serif;color:var(--ink);background:var(--yellow);border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);padding:9px 14px;margin:0 8px 10px 0;cursor:pointer}
+button:active{transform:translate(3px,3px);box-shadow:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+button.right{background:#9fe0b9}
+button.wrong{background:#ffb3ac}
+label{display:block;margin:12px 0;font-weight:600}
+input[type=range]{width:100%;accent-color:var(--red);height:30px}
+#result{font-weight:600}
+#result.good{color:var(--green)}
+#result.bad{color:var(--red)}
+footer{display:flex;gap:20px;align-items:center;padding-top:20px;font-weight:600}
+footer button{margin:0 0 0 auto}
+@media(max-width:760px){body{padding:12px}main{grid-template-columns:1fr}.stage{position:sticky;top:0;z-index:2;padding:8px}canvas{max-height:38vh;object-fit:contain}}
