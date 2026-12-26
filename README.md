@@ -4,7 +4,7 @@ Hey! I made this little game where you start by tying a ceiling fan to your head
 
 ## How to run it
 
-Just open __ in your browser. No install, no setup.
+Just open https://hardik19april-eng.github.io/Ceiling-Fan-to-Helicopter/ in your browser. No install, no setup.
 
 
 ## What you do
